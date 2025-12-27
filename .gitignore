@@ -1,0 +1,36 @@
+# Compiled binaries
+*.exe
+*.o
+*.obj
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
+
+# Node modules (if you add any later)
+node_modules/
+
+# Build directories
+build/
+dist/
+
+# Environment files
+.env
+.env.local
+

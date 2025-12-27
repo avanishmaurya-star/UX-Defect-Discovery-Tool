@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics Dashboard - Payment Confusion Detector</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Analytics Dashboard</h1>
+            <nav>
+                <a href="index.html">Checkout</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="dashboard.html">Analytics</a>
+            </nav>
+        </header>
+
+        <div class="dashboard-container">
+            <!-- Key Metrics -->
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-icon">⏱️</div>
+                    <div class="metric-content">
+                        <h3>Avg. Checkout Time</h3>
+                        <p id="avgCheckoutTime" class="metric-value">0s</p>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-icon">🤔</div>
+                    <div class="metric-content">
+                        <h3>Confusion Events</h3>
+                        <p id="confusionEvents" class="metric-value">0</p>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-icon">✅</div>
+                    <div class="metric-content">
+                        <h3>Conversion Rate</h3>
+                        <p id="conversionRate" class="metric-value">0%</p>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-icon">💬</div>
+                    <div class="metric-content">
+                        <h3>Help Triggered</h3>
+                        <p id="helpTriggered" class="metric-value">0</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Heatmap Visualization -->
+            <div class="dashboard-section">
+                <h2>👁️ Gaze Heatmap</h2>
+                <p>This shows where users looked most during checkout. Darker areas indicate more attention.</p>
+                <div class="heatmap-container">
+                    <canvas id="heatmapCanvas"></canvas>
+                </div>
+            </div>
+
+            <!-- Charts -->
+            <div class="charts-grid">
+                <div class="chart-container">
+                    <h3>Confusion Events Over Time</h3>
+                    <canvas id="confusionChart"></canvas>
+                </div>
+                <div class="chart-container">
+                    <h3>Zone Dwell Time</h3>
+                    <canvas id="dwellTimeChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Confusion Hotspots -->
+            <div class="dashboard-section">
+                <h2>🔥 Confusion Hotspots</h2>
+                <div id="hotspotsList" class="hotspots-list">
+                    <p class="no-data">No confusion detected yet. Complete a checkout to see data.</p>
+                </div>
+            </div>
+
+            <!-- Session Timeline -->
+            <div class="dashboard-section">
+                <h2>📈 Session Timeline</h2>
+                <div id="timelineContainer" class="timeline">
+                    <p class="no-data">No session data available yet.</p>
+                </div>
+            </div>
+
+            <div class="dashboard-actions">
+                <button id="resetData" class="btn btn-secondary">Reset All Data</button>
+                <button id="exportReport" class="btn btn-primary">Export Report</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
+

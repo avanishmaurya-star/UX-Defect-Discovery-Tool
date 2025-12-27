@@ -1,0 +1,48 @@
+========================================
+EXACT COMMANDS FOR YOUR REPOSITORY
+========================================
+
+Repository URL: https://github.com/avanishmaurya-star/UX-Defect-Discovery-Tool.git
+
+Copy and paste these commands ONE BY ONE in PowerShell:
+
+1. Initialize git:
+   git init
+
+2. Add all files:
+   git add .
+
+3. Commit files:
+   git commit -m "Initial commit: Payment Confusion Detector - Hackathon Project"
+
+4. Add remote repository:
+   git remote add origin https://github.com/avanishmaurya-star/UX-Defect-Discovery-Tool.git
+
+5. Set branch to main:
+   git branch -M main
+
+6. Push to GitHub:
+   git push -u origin main
+
+========================================
+IMPORTANT NOTES:
+========================================
+
+- If you get authentication errors, you may need to:
+  1. Go to GitHub → Settings → Developer settings → Personal access tokens
+  2. Generate a new token with "repo" permissions
+  3. Use your username and the token as password when prompted
+
+- If git command is not found:
+  1. Install Git: https://git-scm.com/download/win
+  2. Restart PowerShell after installation
+  3. Run commands again
+
+- Alternative: Use GitHub Desktop
+  1. Download: https://desktop.github.com/
+  2. File → Add Local Repository
+  3. Select this folder
+  4. Click "Publish repository"
+
+========================================
+

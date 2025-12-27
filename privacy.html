@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Dashboard - Payment Confusion Detector</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔒 Privacy Dashboard</h1>
+            <nav>
+                <a href="index.html">Checkout</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="dashboard.html">Analytics</a>
+            </nav>
+        </header>
+
+        <div class="privacy-dashboard">
+            <div class="privacy-card">
+                <h2>👁️ Eye Tracking Status</h2>
+                <div class="status-indicator">
+                    <div id="privacyStatus" class="status-badge">
+                        <span id="statusIcon">🟢</span>
+                        <span id="statusText">Active</span>
+                    </div>
+                </div>
+                <button id="toggleTracking" class="btn btn-primary">Disable Tracking</button>
+            </div>
+
+            <div class="privacy-card">
+                <h2>📊 Data Processing</h2>
+                <div class="data-info">
+                    <div class="info-item">
+                        <strong>Where is data processed?</strong>
+                        <p>All eye tracking data is processed locally in your browser. Nothing is sent to any server.</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>What data is collected?</strong>
+                        <p>Only gaze coordinates (x, y positions) are tracked. No images or video are stored.</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>How long is data kept?</strong>
+                        <p>Data is only kept in your browser session. When you close the tab, all data is cleared.</p>
+                    </div>
+                    <div class="info-item">
+                        <strong>Can I see my data?</strong>
+                        <p>Yes! Check the Analytics dashboard to see heatmaps and metrics.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="privacy-card">
+                <h2>🎯 What We Track</h2>
+                <div class="tracking-details">
+                    <div class="detail-item">
+                        <span class="icon">📍</span>
+                        <div>
+                            <strong>Gaze Position</strong>
+                            <p>Where you're looking on the screen (x, y coordinates)</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <span class="icon">⏱️</span>
+                        <div>
+                            <strong>Dwell Time</strong>
+                            <p>How long you look at specific areas</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <span class="icon">🔄</span>
+                        <div>
+                            <strong>Revisits</strong>
+                            <p>How many times you return to the same section</p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <span class="icon">👀</span>
+                        <div>
+                            <strong>Eye Movements</strong>
+                            <p>Patterns of eye movement (saccades)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="privacy-card">
+                <h2>🛡️ Your Rights</h2>
+                <ul class="rights-list">
+                    <li>✅ You can disable tracking at any time</li>
+                    <li>✅ You can clear all stored data</li>
+                    <li>✅ You can view what data is being processed</li>
+                    <li>✅ You can opt out completely</li>
+                    <li>✅ No data is shared with third parties</li>
+                </ul>
+                <div class="privacy-actions">
+                    <button id="clearData" class="btn btn-secondary">Clear All Data</button>
+                    <button id="exportData" class="btn btn-secondary">Export My Data</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="privacy.js"></script>
+</body>
+</html>
+
